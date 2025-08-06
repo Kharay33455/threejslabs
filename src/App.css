@@ -1,0 +1,309 @@
+.EchoObserver.Expand {
+  transform: scale(1.5);
+  box-shadow:
+    1vmin 2vmin 5vmin rgba(0, 0, 0, 0.1),
+    1vmin 5vmin 5vmin rgba(1, 1, 1, 1);
+}
+
+.EchoObserver {
+  transition: transform 0.5s linear;
+}
+
+#EchosWrap {
+  display: flex;
+  overflow-x: scroll;
+  width: 100%;
+  gap: 2vmin;
+  height: 60vh;
+}
+
+.SingleSATImg {
+  width: 100%;
+}
+
+.SATWrap {
+  height: 50vh;
+  display: flex;
+  width: 90vw;
+  overflow-y: hidden;
+  overflow-x: scroll;
+}
+
+.SATObjInner {
+  height: 60%;
+  align-self: flex-end;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 10% 50% 40%;
+  background: rgba(14, 13, 16, 0.5);
+  padding: 0 2vmin;
+}
+
+.Link {
+  color: rgba(189, 222, 228, 0.7);
+  text-decoration: underline;
+  font-size: 0.9em
+}
+
+.SATObj {
+  border-radius: 10vmin;
+  margin: 0 2vmin;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+}
+
+.RepIcon {
+  font-size: 0.8em;
+}
+
+.ProgWrapper {
+  width: 100%;
+  background: rgb(10, 100, 140);
+  border-bottom-left-radius: 5vmin;
+  display: flex;
+  align-items: center;
+}
+
+.RepList {
+  margin-top: 5vh;
+  display: grid;
+  grid-template-columns: 10% 80% 10%
+}
+
+.RepProgBar {
+  height: 2vh;
+  border-radius: 5vmin;
+  border-top-left-radius: 0;
+  transition: width 1s linear;
+}
+
+.AbInner {
+  overflow: hidden;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.DisplayMsgText {
+  margin: 2vh 0;
+  text-align: center;
+  color: white;
+}
+
+.DisplayMsgTextDiv {
+  width: 80vw;
+  border-radius: 2vw;
+}
+
+.DisplayMsgWrapper {
+  position: absolute;
+  width: 100vw;
+  top: -10vh;
+  z-index: 99;
+  transition: top 1s linear;
+}
+
+.FormWrap {
+  margin-bottom: 3vh;
+}
+
+#InfoText {
+  font-size: 0.8em;
+  padding-right: 2vw;
+  color: white
+}
+
+.Buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5vw;
+}
+
+.Form {
+  width: 100%;
+  border-bottom: 1px solid rgb(167, 248, 27);
+  background: transparent;
+  padding: 1vw;
+  outline: none;
+  color: white;
+}
+
+.Form::placeholder {
+  color: rgb(4, 230, 238)
+}
+
+.Form:focus {
+  border-bottom: 1px solid rgb(4, 230, 238);
+  outline: none;
+}
+
+#Header {
+  color: white;
+  font-size: 7vw;
+  padding-left: 2vw;
+}
+
+.HomeIcon {
+  color: #58C3CD;
+}
+
+.HomeIconCont {
+  background: #131426;
+  border-radius: 100%;
+  border: ridge;
+  border-top-color: #58C3CD;
+  border-bottom-color: #58C3CD;
+  border-right-color: #1C5E74;
+  border-left-color: #1C5E74;
+  cursor: pointer;
+}
+
+.Center {
+  display: grid;
+}
+
+.Vertically {
+  align-items: center;
+}
+
+.Horizontally {
+  justify-content: center;
+}
+
+.Absolute {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  display: grid;
+  outline: 1px solid black;
+  padding: 0 2vw;
+}
+
+#Info {
+  width: 30vw;
+  font-size: 1.2em;
+  position: absolute;
+  top: 5vh;
+  right: 0;
+  color: rgb(50, 0, 50);
+}
+
+
+/* Mobile */
+@media screen and (max-width:600px) {
+  .SATObj {
+    min-width: 100%;
+    min-height: 100vw;
+  }
+
+  .HomeIcon {
+    width: 4vw;
+    height: 4vw;
+  }
+
+  .HomeIconCont {
+    width: 16vw;
+    height: 16vw;
+    border-width: 1.6vw;
+  }
+
+  #Header {
+    font-size: 7vw
+  }
+
+  #Info {
+    position: relative;
+    width: 100%;
+    align-self: flex-end;
+    margin-bottom: 10vh;
+    padding: 0 1vw;
+    ;
+  }
+
+  .Buttons.Tablet {
+    display: none;
+  }
+
+  .Buttons.Desktop {
+    display: none;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width:601px) and (max-width:1024px) {
+  .SATObj {
+    min-width: 50%;
+    min-height: 50vw;
+  }
+
+  .HomeIcon {
+    width: 2vw;
+    height: 2w;
+  }
+
+  .HomeIconCont {
+    width: 8vw;
+    height: 8vw;
+    border-width: 1vw;
+  }
+
+  .Buttons.Desktop {
+    display: none;
+  }
+
+  #InfoText {
+    font-size: 1.1em;
+  }
+
+  #Header {
+    font-size: 5vw
+  }
+
+  .Buttons.Mobile {
+    display: none;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width:1025px) {
+  .SATObj {
+    min-width: 30%;
+    min-height: 30vw;
+  }
+
+  .Buttons.Desktop {
+    height: 40vh;
+  }
+
+  .HomeIcon {
+    width: 1.5vw;
+    height: 1.5vw;
+  }
+
+  .HomeIconCont {
+    width: 6vw;
+    height: 6vw;
+    border-width: 0.75vw;
+  }
+
+  #InfoText {
+    font-size: 1.3em;
+  }
+
+  #Header {
+    font-size: 3vw
+  }
+
+  .Buttons.Tablet {
+    display: none;
+  }
+
+  .Buttons.Mobile {
+    display: none;
+  }
+}
